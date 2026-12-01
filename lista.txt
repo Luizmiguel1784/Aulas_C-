@@ -1,0 +1,12 @@
+
+1. Lista de compras
+Crie um programa que solicite o nome de cinco produtos e armazene-os em uma lista. Apresente todos os produtos cadastrados e a quantidade total de itens.
+2. Organizador de números
+Solicite dez números inteiros e armazene-os em uma lista. Apresente:
+- Os números na ordem em que foram digitados.
+- Os números em ordem crescente.
+- Os números em ordem decrescente.
+3. Cadastro de convidados
+Solicite nomes de convidados até que o usuário digite "SAIR". Depois, solicite um nome para excluir da lista. Informe se a exclusão foi realizada e apresente os convidados restantes.
+
+--------------------------------------------------------------
